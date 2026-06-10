@@ -1,0 +1,14 @@
+{
+  "name": "minecraft-bot-aternos",
+  "version": "1.0.0",
+  "description": "Simple Minecraft bot for SKLSMPLOL.aternos.me using node-minecraft-protocol",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "minecraft-protocol": "^1.48.0"
+  },
+  "author": "Grok",
+  "license": "MIT"
+}
